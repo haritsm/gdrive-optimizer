@@ -1,0 +1,21 @@
+# Credentials & secrets
+credentials.json
+token.json
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# Temp files
+tmp/
+*.tmp
+
+# IDE
+.vscode/
+.idea/
